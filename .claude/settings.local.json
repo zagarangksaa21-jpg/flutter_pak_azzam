@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"c:\\\\aplikasi_mobile\" -Recurse -Depth 2)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(flutter pub *)",
+      "PowerShell(flutter pub get 2>&1)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\\", \"$env:USERPROFILE\", \"$env:LOCALAPPDATA\" -Filter \"flutter.bat\" -Recurse -Depth 5 -ErrorAction SilentlyContinue | Select-Object -First 3 FullName)",
+      "PowerShell(& \"C:\\\\Users\\\\HP\\\\Downloads\\\\flutter\\\\bin\\\\flutter.bat\" pub get)"
+    ]
+  }
+}
